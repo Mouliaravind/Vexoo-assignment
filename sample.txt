@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming industries. Machine learning models are trained on large datasets. These models can perform tasks such as classification and prediction.
+
+Deep learning is a subset of machine learning that uses neural networks. It is widely used in computer vision and natural language processing.
+
+Legal systems often rely on structured documents and precedent. Financial systems involve transactions, pricing, and investments.
